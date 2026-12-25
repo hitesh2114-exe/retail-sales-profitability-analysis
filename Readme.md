@@ -40,9 +40,9 @@ The project involves data cleaning, data validation, exploratory analysis, Pivot
 
 ## Dashboard Preview
 
-![Retail Dashboard 1](Screenshots/retail-dashboard-1.png)
+![Retail Dashboard 1](Screenshots/retail-dashboard 1.png)
 
-![Retail Dashboard 2](Screenshots/retail-dashboard-2.png)
+![Retail Dashboard 2](Screenshots/retail-dashboard 2.png)
 
 ## Tools & Techniques
 
